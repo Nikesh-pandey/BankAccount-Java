@@ -3,8 +3,8 @@ class BankAccount{
     
  private double balance;
  
-    public BankAccount(double initalBalance){
-        balance=initalBalance;
+    public BankAccount(double balance){
+        this.balance=balance;
     }
     public void AddBalance(Scanner sc){
         double amt;
@@ -20,9 +20,6 @@ class BankAccount{
         }
         
     }
-    
-    
-    
     
     public void withDraw(Scanner sc){
         double amt;
@@ -51,8 +48,8 @@ class Main{
     public static void main(String[] args){
         Scanner sc= new Scanner(System.in);
         System.out.println("Enter initalBalance");
-        double initalBalance= sc.nextDouble();
-        BankAccount B1= new BankAccount(initalBalance);
+        double balance= sc.nextDouble();
+        BankAccount B1= new BankAccount(balance);
                 B1.AddBalance(sc);
                 B1.withDraw(sc);
                 System.out.println("Final Balance: " + B1.getBalance());
